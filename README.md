@@ -123,40 +123,4 @@ Veritabanı yapısı aşağıdaki gibi üç farklı modelde konum verilerini sak
 ## 5. API İstek Örnekleri
 
 
-```json
-
-
-
-{
-  "user_id": 1,
-  "latitude": 40.7128,
-  "longitude": -74.0060
-}
-
-
-
-
-{
-  "user_id": 1,
-  "target_id": 2,
-  "finish_date": "2024-12-31T23:59:59",
-  "type": "canlı",
-  "location": {
-    "latitude": 40.7128,
-    "longitude": -74.0060
-  }
-}
-
-
-
-
-[
-  {
-    "user_id": 1,
-    "target_id": 2,
-    "location": {"latitude": 40.7128, "longitude": -74.0060},
-    "finish_date": "2024-12-31T23:59:59",
-    "isActive": true
-  }
-]
 
