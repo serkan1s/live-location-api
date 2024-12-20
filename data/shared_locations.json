@@ -1,0 +1,80 @@
+[
+  {
+    "user_id": "1",
+    "target_user_id": "2",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:51:19.991Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:51:20.261Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:51:20.427Z"
+  },
+  {
+    "user_id": "1",
+    "target_user_id": "2",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:51:20.735Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:51:20.984Z"
+  },
+  {
+    "user_id": "1",
+    "target_user_id": "2",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:55:14.265Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T07:55:15.190Z"
+  },
+  {
+    "user_id": "1",
+    "target_user_id": "2",
+    "seconds": 60,
+    "created_at": "2024-12-20T08:26:19.073Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T08:26:20.818Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T08:39:13.424Z"
+  },
+  {
+    "user_id": "1",
+    "target_user_id": "2",
+    "seconds": 60,
+    "created_at": "2024-12-20T08:39:13.632Z"
+  },
+  {
+    "user_id": "1",
+    "target_user_id": "2",
+    "seconds": 60,
+    "created_at": "2024-12-20T08:39:13.934Z"
+  },
+  {
+    "user_id": "2",
+    "target_user_id": "1",
+    "seconds": 60,
+    "created_at": "2024-12-20T08:39:14.220Z"
+  }
+]
