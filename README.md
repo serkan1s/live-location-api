@@ -120,7 +120,7 @@ Veritabanı yapısı aşağıdaki gibi üç farklı modelde konum verilerini sak
 
 **Tip**: Konum paylaşılan tür (anlık veya canlı) bilgisini içerir.
 
-## 5. API İstek Örnekleri
+
 
 
 
