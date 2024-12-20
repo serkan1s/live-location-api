@@ -118,17 +118,18 @@ Veritabanı yapısı aşağıdaki gibi üç farklı modelde konum verilerini sak
 
 ## 5. API İstek Örnekleri
 
-### 5.1. `/update-location` - Konum Güncelleme
-
-POST isteği ile kullanıcı konumunu güncelleyebilir.
 
 ```json
+
+5.1. `/update-location` - Konum Güncelleme
+POST isteği ile kullanıcı konumunu güncelleyebilir.
 {
   "user_id": 1,
   "latitude": 40.7128,
   "longitude": -74.0060
 }
-
+5.2. /share-location - Konum Paylaşma
+POST isteği ile bir kullanıcı, başka bir kullanıcıya konum paylaşabilir.
 {
   "user_id": 1,
   "target_id": 2,
@@ -139,8 +140,8 @@ POST isteği ile kullanıcı konumunu güncelleyebilir.
     "longitude": -74.0060
   }
 }
-/* 5.1. `/update-location` - Konum Güncelleme
-POST isteği ile kullanıcı konumunu güncelleyebilir.*/
+5.3. /shared-locations - Paylaşılan Konumları Görüntüleme
+GET isteği ile tüm kullanıcılar arasında paylaşılan konumlar görülebilir.
 [
   {
     "user_id": 1,
@@ -150,4 +151,4 @@ POST isteği ile kullanıcı konumunu güncelleyebilir.*/
     "isActive": true
   }
 ]
-json```
+
