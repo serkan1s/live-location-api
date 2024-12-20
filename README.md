@@ -139,7 +139,8 @@ POST isteği ile kullanıcı konumunu güncelleyebilir.
     "longitude": -74.0060
   }
 }
-
+/* 5.1. `/update-location` - Konum Güncelleme
+POST isteği ile kullanıcı konumunu güncelleyebilir.*/
 [
   {
     "user_id": 1,
