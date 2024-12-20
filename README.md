@@ -50,6 +50,10 @@ Socket ile:
 
 verileri yenilenecektir.
 
+### 1.7. Konum süresi bitmesi ve iptal
+Konum süresi bittiğinde veya iptal edildiğinde isActive false olucak ve konum paylaşım ekranında bittiği gösterilecek
+
+
 ## 2. Express API Servisleri
 
 Aşağıdaki servisler, kullanıcıların konum verilerini yönetmek için kullanılacaktır:
